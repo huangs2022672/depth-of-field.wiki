@@ -2,8 +2,6 @@ Welcome to the Wiki for Depth of Field!
 
 # Depth of Field Design Documentation
 
-[Depth of Field Heroku]((live link coming soon!))
-
 [Depth of Field Heroku] () (live link coming soon!)
 
 + [MVP List](https://github.com/huangs2022672/depth-of-field/wiki/MVP-List)
