@@ -17,6 +17,7 @@ Depth of Field is a clone of Flickr - a photo-sharing platform that allows users
 + users can delete their own photos
 + users can view photos uploaded by other users
 + users can update descriptions, tags, etc for photos
++ when users view photos they have the option to click on arrows on the left and right to go to the prev or the next photo
 
 ### 4. Follow / Comment (2 days)
 + users can follow other users (photos from users you are following will show up in your landing page: activities)
