@@ -1,4 +1,4 @@
-Welcome to the Wiki for Depth-of-field!
+Welcome to the Wiki for [Depth-of-field](https://github.com/huangs2022672/depth-of-field/wiki/Home)!
 
 # [Depth-of-field](https://github.com/huangs2022672/depth-of-field/wiki/Home) Design Documents
 
