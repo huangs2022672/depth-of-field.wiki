@@ -1,8 +1,8 @@
-Welcome to the Wiki depth-of-field!
+Welcome to the Wiki for depth-of-field!
 
 ## depth-of-field Design Documents
 
-### [Depth of Field](https://github.com/huangs2022672/depth-of-field/wiki/Home)
+### [depth-of-field](https://github.com/huangs2022672/depth-of-field/wiki/Home)
 
 + [MVP List](https://github.com/huangs2022672/depth-of-field/wiki/1.-MVP-List)
 + [Database Schema] (database-schema)
