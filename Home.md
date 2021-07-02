@@ -1,4 +1,4 @@
-Welcome to the Wiki for [Depth-of-field](https://github.com/huangs2022672/depth-of-field/wiki/Home)!
+Welcome to the Wiki for [Depth-of-field](https://depth-of-field.herokuapp.com/)!
 
 ## Depth-of-field Design Documents
 
